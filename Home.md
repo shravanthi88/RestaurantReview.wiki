@@ -20,3 +20,5 @@ Each survey belongs to a restaurant.
 
 
 I have multiple restaurants say around 4-5 I will be working with, to whom the customers can provide any reviews along with the survey based on their individual experience.All the reviews for the restaurant can be displayed under the restaurant page with reviews listed based on the ratings. For the customer page, customer's profile like age, location will be displayed and below that one can view the ratings provided for each restaurant.The statistics page will display a table of stats for each restaurant which is cumulative average provided in the survey for the ambiance, food and hygiene, ratings.
+
+URL:https://github.com/shravanthi88/RestaurantReview/tree/checkpoint1 - this has the checkpoint1 submission, sorry for not updating the URL
