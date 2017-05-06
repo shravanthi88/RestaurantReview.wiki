@@ -6,7 +6,7 @@ It allows end users/ customer to have a profile to create/edit their reviews or 
 
 The end users need to respond to the  survey provided for the restaurants by the web application and write a review and rate the restaurant.
 
-The restaurant owner/representative can view the ratings in the form of statistics.
+The admin of the web application can create restaurants for the web application and view the list of customers present in the web application.
 
 Following my domain classes and their relationship of now: Customer,Restaurant,Survey.
 
@@ -18,7 +18,25 @@ Each restaurant can have multiple surveys
 
 Each survey belongs to a restaurant.
 
-One can create new restaurant, to whom the customers can provide any reviews along with the survey based on their individual experience.All the reviews for the restaurant can be displayed under the restaurant page with reviews listed. For the customer page, customer's profile like age, location will be displayed and below that one can view the reviews provided for each restaurant.The survey tab will display a pie chart based on the average value entered by all customers for for each restaurant provided in the survey for the ambiance, food and hygiene, ratings.
-There is a search functionality implemented where customers can search based on restaurant name and/or cuisine type.
+USE CASE:
 
-Login details provided for both restaurant representative and customer, so that restaurant representative cant write any reviews or surveys or edit them. Only customer can create them.
+1. Admin-
+    * can create restaurants, edit or delete them,view list of customers registered/ present.
+    * search for restaurants,
+    * view the restaurant page, ratings, review and survey.
+    * cant write any reviews
+2. Customers-
+      * provide review and ratings along with the survey based on their individual experience.
+      * view their profile, reviews created by them, edit or delete their profiles.
+      * search for restaurants,
+      * view the restaurant page, ratings, review and survey.
+3. Anonymous -
+       * search for restaurants,
+       * view the restaurant page, ratings, review and survey.
+       * cant write any reviews
+4. Restaurant- 
+         * All the reviews for the restaurant can be displayed under the restaurant page with reviews listed. 
+         * The survey tab will display a pie chart based on the average value entered by all customer(s) for for each restaurant provided in the survey for the ambiance, food and hygiene, ratings.
+          * There is a search functionality implemented where customers can search based on restaurant name and/or cuisine type.
+
+Login details provided for both admin and customer, so that admin cant write any reviews or surveys or edit them. Only customer can create them.To able to review or create a survey, once has to login.
