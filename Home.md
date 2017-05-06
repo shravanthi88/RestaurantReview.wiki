@@ -20,7 +20,7 @@ Each survey belongs to a restaurant.
 
 USE CASE:
 
-1. Admin-
+1. Rep (Admin role)-
     * can create restaurants, edit or delete them,view list of customers registered/ present.
     * search for restaurants,
     * view the restaurant page, ratings, review and survey.
