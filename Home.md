@@ -25,6 +25,7 @@ USE CASE:
     * search for restaurants,
     * view the restaurant page, ratings, review and survey.
     * cant write any reviews
+    * can create customers
 2. Customers-
       * provide review and ratings along with the survey based on their individual experience.
       * view their profile, reviews created by them, edit or delete their profiles.
@@ -42,6 +43,7 @@ USE CASE:
 Login details provided for both admin and customer, so that admin cant write any reviews or surveys or edit them. Only customer can create them.To able to review or create a survey, once has to login.
 
 PS:
+Once Customers are created need to assign them, customer role through backend.
 Regarding integrating the charts in my application, I referred the below page:
 https://grails101.wordpress.com/2012/04/13/how-to-add-a-simple-search-form/
 and for displaying the ratings as starts referred online for the design.
